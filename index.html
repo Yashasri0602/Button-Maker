@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button Maker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        roboto: ["Roboto"]
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body>
+    <div class="bg-gradient-to-r from-[#09203f] to-[#537895] p-4">
+        <h1 class="text-center text-white font-roboto text-2xl font-medium mb-4">
+            Button Maker
+        </h1>
+        <div class="bg-white p-6 rounded-lg">
+            <div class="flex flex-col md:flex-row">
+                <div class="w-full">
+                    <p class="text-gray-500 font-roboto text-xs font-bold mt-3 mb-1">
+                        BACKGROUND COLOR
+                    </p>
+                    <input id="bgColorInput" type="text" class="w-full h-10 border border-gray-300 rounded-md pl-3" />
+                    <p class="text-gray-500 font-roboto text-xs font-bold mt-3 mb-1">
+                        FONT COLOR
+                    </p>
+                    <input id="fontColorInput" type="text" class="w-full h-10 border border-gray-300 rounded-md pl-3" />
+                    <p class="text-gray-500 font-roboto text-xs font-bold mt-3 mb-1">
+                        FONT SIZE (in px)
+                    </p>
+                    <input id="fontSizeInput" type="text" class="w-full h-10 border border-gray-300 rounded-md pl-3" />
+                    <p class="text-gray-500 font-roboto text-xs font-bold mt-3 mb-1">
+                        FONT WEIGHT
+                    </p>
+                    <input id="fontWeightInput" type="text" class="w-full h-10 border border-gray-300 rounded-md pl-3" />
+                    <p class="text-gray-500 font-roboto text-xs font-bold mt-3 mb-1">
+                        PADDING (in px)
+                    </p>
+                    <input id="paddingInput" type="text" class="w-full h-10 border border-gray-300 rounded-md pl-3" />
+                    <p class="text-gray-500 font-roboto text-xs font-bold mt-3 mb-1">
+                        BORDER RADIUS (in px)
+                    </p>
+                    <input id="borderRadiusInput" type="text" class="w-full h-10 border border-gray-300 rounded-md pl-3" />
+                    <div class="text-right mt-4">
+                        <button id="applyButton" onclick="onApplyProperties()" class="bg-blue-500 text-white p-2.5 rounded-md hover:bg-blue-600">
+                            Apply
+                        </button>
+                    </div>
+                </div>
+                <div class="w-full flex justify-center items-center">
+                    <button id="customButton" class="custom-button font-roboto text-center bg-gray-200 p-3 rounded-md">
+                        Custom Button
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
